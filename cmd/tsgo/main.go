@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/microsoft/typescript-go/internal/execute"
+	"github.com/jevinskie/typescript-go/pkg/execute"
 )
 
 func main() {

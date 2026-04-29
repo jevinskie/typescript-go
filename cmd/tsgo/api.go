@@ -9,9 +9,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/microsoft/typescript-go/internal/api"
-	"github.com/microsoft/typescript-go/internal/bundled"
-	"github.com/microsoft/typescript-go/internal/core"
+	"github.com/jevinskie/typescript-go/pkg/api"
+	"github.com/jevinskie/typescript-go/pkg/bundled"
+	"github.com/jevinskie/typescript-go/pkg/core"
 )
 
 func runAPI(args []string) int {
